@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <title>Mystery Card Hackathon</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <title>Mystery Cards</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -11,13 +11,10 @@
 
   <div class="grid" id="cardGrid"></div>
 
-  <!-- Popup -->
-  <div class="modal" id="modal">
-    <div class="modal-content">
-      <h2 id="modalTitle"></h2>
-      <p id="modalText"></p>
-      <button onclick="closeModal()">Close</button>
-    </div>
+  <div class="flashcard" id="flashcard">
+    <h2 id="fcTitle"></h2>
+    <p id="fcDesc"></p>
+    <button onclick="closeFlashcard()">Close</button>
   </div>
 
   <script src="script.js"></script>
